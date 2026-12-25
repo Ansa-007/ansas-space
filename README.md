@@ -55,7 +55,3 @@ Sam Example,sam@example.com
 
 ## Notes
 This is a functional starter project, not a fully audited enterprise product. Do not use real brands or impersonation in ways that violate law or provider policy. Keep simulations clearly authorized and limited to your organization.
-
-
-## Production deployment
-See [DEPLOYMENT.md](DEPLOYMENT.md) and the included `render.yaml` Blueprint. Production uses PostgreSQL, Flask-WTF CSRF, secure cookies, and HTTPS-aware security headers. Keep one web instance/worker until the in-process scheduler is moved to a dedicated worker.
